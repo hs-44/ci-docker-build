@@ -5,7 +5,7 @@ import numpy as np
 
 st.set_page_config(page_title="Financial Planning Calculator")
 
-st.title("Financial Planning Calculator-Jan-2025")
+st.title("Financial Planning Calculator-Jan-2027")
 
 st.header("**Monthly Income-Oct-2022**")
 st.subheader("Salary-2025")
